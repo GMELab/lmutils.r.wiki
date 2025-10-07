@@ -1,7 +1,3 @@
-## Introduction
-
-`lmutils` is an R package that provides utilities for working with matrices and data frames. It is built on top of the [Rust programming language](https://rust-lang.org) for performance and safety. The package provides a way to store matrices in memory and perform operations on them, as well as functions for working with data frames.
-
 `lmutils` is built primarily around the `Mat` object. These are designed to be used to perform operations on matrices without loading them into memory until necessary. This can be useful for working with lots of large matrices, like hundreds of gene blocks.
 
 To get started with your first `Mat` object, you can use the following code:
