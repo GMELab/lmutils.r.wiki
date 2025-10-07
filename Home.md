@@ -1,4 +1,5 @@
-Welcome to `lmutils`! `lmutils` is an R library that allows for blazingly fast statistical analysis in R, outperforming base R functions and common packages by 4-80x.
+Welcome to `lmutils`! `lmutils` is an R library that allows for blazingly fast statistical analysis in R, outperforming base R functions and common packages by 4-80x. It provides provides utilities for working with matrices and data frame and is built on top of the [Rust programming language](https://rust-lang.org) for performance and safety. The package provides a way to store matrices in memory and perform operations on them, as well as functions for working with data frames.
+
 
 ## Installation
 
